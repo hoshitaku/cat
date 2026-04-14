@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>你是什么猫？</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="quiz-app">
+      <section class="photo-panel" aria-label="猫咪照片">
+        <img
+          src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1200&q=80"
+          alt="一只认真看向镜头的猫"
+        />
+        <div class="photo-caption">
+          <p>猫格检测所</p>
+          <h1>你是什么猫？</h1>
+          <span>12 道小题，测出你的今日猫咪人格。</span>
+        </div>
+      </section>
+
+      <section class="quiz-panel" aria-labelledby="quiz-title">
+        <div class="progress-wrap" aria-label="答题进度">
+          <div class="progress-meta">
+            <span id="step-label">第 1 题</span>
+            <span id="progress-label">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+
+        <form id="quiz-form" class="quiz-form">
+          <p class="eyebrow" id="quiz-kicker">快速选择</p>
+          <h2 id="quiz-title"></h2>
+          <p id="quiz-help" class="quiz-help"></p>
+          <div id="options" class="options" role="radiogroup" aria-labelledby="quiz-title"></div>
+
+          <div class="form-actions">
+            <button type="button" class="button secondary" id="back-button">上一题</button>
+            <button type="button" class="button primary" id="next-button">下一题</button>
+          </div>
+        </form>
+
+        <section class="result-panel hidden" id="result-panel" aria-live="polite">
+          <p class="eyebrow">测试结果</p>
+          <h2 id="result-title"></h2>
+          <p id="result-summary" class="result-summary"></p>
+          <img id="result-image" src="" alt="" />
+          <ul id="result-traits" class="trait-list"></ul>
+          <button type="button" class="button primary" id="restart-button">再测一次</button>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
